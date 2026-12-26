@@ -1,6 +1,6 @@
 # 3x+1 problem: new high-Gamma and low-level numbers
 
-Author: **Federico Finocchiaro**, Italy, with the help of Claude (Anthropic) for the code and the analysis.
+Author: **Federico Finocchiaro**, Italy.
 Search run on 24–25 December 2026 on a laptop (Intel i5-13420H, 8 cores, 24 GB RAM).
 
 ## Results
